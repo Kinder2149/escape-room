@@ -3,7 +3,7 @@
 > À lire en premier à chaque session, avant toute action.
 > Nom de travail : **Manoir** (changé le 16/07/2026 — la maison est appelée à grandir).
 
-## STATUT — fait foi pour les statuts (lu par Pilotage)
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
 
 ```
 STATUT DU PROJET : En pause
