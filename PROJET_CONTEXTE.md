@@ -7,24 +7,26 @@
 
 ```
 STATUT DU PROJET : En pause
-MISSION : Manoir, du pavillon au manoir (jets 7 à 12) — Close
-MISSION : Les trois pistes (jets 13 à 17) — Close
-  Étape : Le geste qui expose (jet 13) — Close — critère : ouvrir un coffre ou prendre un objet cloue le joueur 2-3 s à découvert, jamais en se cachant
-  Étape : L'étau (jet 14) — Close — critère : un rôdeur qui voit le joueur prévient l'autre, qui rejoint s'il peut arriver utilement
-  Étape : Le fil rouge (jets 15 à 17) — Close — critère : noms de pièces visibles en entrant, pièce d'introduction à deux portes, carte au bouton M
-MISSION : Quartier cubique — En attente (1)
-  Étape : (aucune écrite) — contenu de jeu du cube non tranché
-REPRISE : trancher avec Kinder le contenu de jeu du cube, puis écrire les étapes et leurs critères
+MISSION : aucune
+REPRISE
+  Fait : manoir terminé (missions closes, jets 7 à 17) ; cube construit en isolé (6 faces posées, bascule fonctionnelle, torche)
+  Reste : contenu de jeu du quartier cubique (objectifs, tension, rôdeurs), puis écrire ses étapes et leurs critères
+  Prochaine action : Aucune : projet en pause (décision de Kinder, 2026-12-12) ; à sa reprise : quel contenu de jeu pour le quartier cubique (reprendre le fil rouge du manoir, ou autre chose) ?
+  Branche : main (dépôt escape-room)
+  Date : 2026-12-12
+SERVICES : section 2
 IDÉES PARQUÉES :
   - Le son
   - Les textures
   - Les meubles bas franchissables
   - La cave
   - Une course à deux joueurs
-  - Générer le manoir au hasard
-  - Portage Android
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder.)*
+
+## 2. SERVICES
+
+**Services** : aucun
 
 ## Intention
 Un jeu d'évasion en vue première personne. Le joueur se réveille dans un manoir clos qu'il ne connaît pas, sans savoir où il est. Pour sortir, il doit remonter une chaîne : **deux morceaux de clé → le coffre-fort → le badge → la porte rouge** — le tout en évitant **deux rôdeurs** qui traquent dans la pénombre, un par niveau. Des cachettes permettent de les laisser passer.
@@ -152,3 +154,23 @@ L'exécution n'est engagée qu'après le figé. Une décision n'existe que si el
 **Le contenu de jeu (objectifs, tension, rôdeurs) n'existe toujours pas sur le cube** — c'est la suite naturelle maintenant que le décor des 6 faces est posé, mais rien n'est tranché sur sa forme (reprendre le fil rouge du manoir ? autre chose ?).
 
 **Correctif du 11/08/2026 : le joueur du cube n'avait pas de torche.** Constat de Kinder après test (« ça fait vide, pas de nom de pièce en entrant, manque une touche esthétique ») — le diagnostic (capture d'écran via godot-ai, jeu lancé) a montré que ce n'était pas un défaut de décor mais l'absence totale de `SpotLight3D` sur `joueur_cube.tscn` (le joueur du manoir en a une, `joueur.tscn` → `Camera3D/Torche`). Sans elle, les pièces sont noires et les plaques de noms (mêmes `Label3D` ombrés que le manoir, jet 15) ne captent aucune lumière donc restent invisibles — le mécanisme marchait déjà, on ne le voyait juste pas. Torche ajoutée, identique à celle du manoir. **Second correctif :** `_etagere()` dans `quartier.gd` posait des tablettes vides ; elle pose maintenant un bric-à-brac (3 objets par tablette, tailles/teintes variées) sur les trois tablettes basses.
+
+---
+
+## 9. BACKLOG — OBLIGATOIRE Proche-petit groupe — OPTIONNEL Perso/Client
+
+> Missions à venir, numérotées dans l'ordre où elles passeront (R29, R88). Ce qui ferme une mission : fichier 3 de la méthode, §5.
+
+### Sorti du bloc STATUT le 2026-12-12
+
+MISSION : Manoir, du pavillon au manoir (jets 7 à 12) — Close
+MISSION : Les trois pistes (jets 13 à 17) — Close
+  Étape : Le geste qui expose (jet 13) — Close — critère : ouvrir un coffre ou prendre un objet cloue le joueur 2-3 s à découvert, jamais en se cachant
+  Étape : L'étau (jet 14) — Close — critère : un rôdeur qui voit le joueur prévient l'autre, qui rejoint s'il peut arriver utilement
+  Étape : Le fil rouge (jets 15 à 17) — Close — critère : noms de pièces visibles en entrant, pièce d'introduction à deux portes, carte au bouton M
+MISSION : Quartier cubique — En attente (1)
+  Étape : (aucune écrite) — contenu de jeu du cube non tranché
+REPRISE (ancienne) : trancher avec Kinder le contenu de jeu du cube, puis écrire les étapes et leurs critères
+IDÉES PARQUÉES (en trop) :
+  - Générer le manoir au hasard
+  - Portage Android
