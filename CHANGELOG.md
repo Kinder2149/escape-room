@@ -1,5 +1,7 @@
 # CHANGELOG — Escape room (Manoir)
 
+## 2026-12-16 : remise à plat de la fiche (mission Remise à plat des fiches)
+
 ## 2026-11-24 — Mise à plat (v7.7, lot 3) : statut unique En pause
 
 ## 2026-11-10 — Tri des projets (lot 4)

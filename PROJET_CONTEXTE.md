@@ -3,7 +3,12 @@
 > À lire en premier à chaque session, avant toute action.
 > Nom de travail : **Manoir** (changé le 16/07/2026 — la maison est appelée à grandir).
 
-## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+**Famille** : Perso
+**Dernière mise à jour** : 2026-12-16
+
+---
+
+## STATUT — fait foi pour les statuts (lu par Pilotage)
 
 ```
 STATUT DU PROJET : En pause
@@ -24,9 +29,73 @@ IDÉES PARQUÉES :
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder.)*
 
-## 2. SERVICES
+---
+
+## 1. IDENTITÉ
+
+| Champ | Valeur |
+|---|---|
+| Nom | escape-room (nom de travail : Manoir) |
+| Famille | Perso |
+| Type | à vérifier (jeu 3D Godot, hors des quatre types du gabarit) |
+| Objectif (1 phrase) | Jeu d'évasion en vue première personne dans un manoir : remonter une chaîne d'objets jusqu'à la porte rouge en évitant deux rôdeurs. |
+| Statut | Voir le bloc STATUT en tête de fichier |
+| Utilisateurs | Kinder (test à la main) |
+| Dernière mise à jour | 2026-12-16 |
+
+---
+
+## 2. STACK ET SERVICES
+
+**Frontend :** Godot (moteur), décors et objets faits sous Blender ; voir « La chaîne d'outils » en annexe.
+
+**Backend :** aucun.
+
+**Base de données :** aucune.
 
 **Services** : aucun
+
+Graphe : absent (graphify ne détecte aucun fichier `.gd`/`.tscn` sur ce projet, constat du 09/08/2026, voir l'audit de reprise en annexe).
+
+---
+
+## 4. FONCTIONNALITÉS
+
+**✅ Stables**
+- Manoir terminé : missions « du pavillon au manoir » (jets 7 à 12) et « Les trois pistes » (jets 13 à 17) closes ; détail dans `BASE.md` et `PLAN.md`.
+- Cube construit en isolé : 6 faces posées avec pièces, plaques et mobilier, bascule fonctionnelle, torche (état du 11/08/2026).
+
+**🚧 En cours**
+- aucune (projet en pause) ; contenu de jeu du quartier cubique non tranché.
+
+**❌ Bugs connus**
+- aucun consigné dans cette fiche ; 70 fichiers non enregistrés signalés à l'audit du 2026-08-06, état actuel du dépôt : propre (à vérifier si le contenu du cube est bien enregistré).
+
+**🔒 Hors scope**
+- La cave, le son, les textures, les meubles bas franchissables, la course à deux, la génération aléatoire du manoir, le portage Android (voir « Idées parquées » en annexe).
+
+---
+
+## 6. DÉCISIONS FIGÉES
+
+| Date | Décision | Raison |
+|---|---|---|
+| | (aucune décision figée documentée ; les décisions tranchées sont dans les jets de `BASE.md` et dans le texte d'annexe ci-dessous, « La question ouverte ») | |
+
+---
+
+## 8. SESSION EN COURS
+
+**Graphify :** ☐ GRAPH_REPORT.md lu | ☑ Absent (graphe impossible sur ce code)
+**Objectif de la session :** remise à plat de la fiche (aucun code touché)
+**Fichiers concernés :** PROJET_CONTEXTE.md, CHANGELOG.md
+**Hors scope cette session :** tout le code
+**Résultat fin de session :** fiche conforme au gabarit
+**Graphe mis à jour :** ☐ Non (aucun fichier de code modifié)
+
+---
+
+## Annexe — contenu d'origine de la fiche (conservé tel quel)
 
 ## Intention
 Un jeu d'évasion en vue première personne. Le joueur se réveille dans un manoir clos qu'il ne connaît pas, sans savoir où il est. Pour sortir, il doit remonter une chaîne : **deux morceaux de clé → le coffre-fort → le badge → la porte rouge** — le tout en évitant **deux rôdeurs** qui traquent dans la pénombre, un par niveau. Des cachettes permettent de les laisser passer.
@@ -161,6 +230,8 @@ L'exécution n'est engagée qu'après le figé. Une décision n'existe que si el
 
 > Missions à venir, numérotées dans l'ordre où elles passeront (R29, R88). Ce qui ferme une mission : fichier 3 de la méthode, §5.
 
+1. Quartier cubique — en attente de son tour (aucune étape écrite ; contenu de jeu du cube non tranché)
+
 ### Sorti du bloc STATUT le 2026-12-12
 
 MISSION : Manoir, du pavillon au manoir (jets 7 à 12) — Close
@@ -168,7 +239,7 @@ MISSION : Les trois pistes (jets 13 à 17) — Close
   Étape : Le geste qui expose (jet 13) — Close — critère : ouvrir un coffre ou prendre un objet cloue le joueur 2-3 s à découvert, jamais en se cachant
   Étape : L'étau (jet 14) — Close — critère : un rôdeur qui voit le joueur prévient l'autre, qui rejoint s'il peut arriver utilement
   Étape : Le fil rouge (jets 15 à 17) — Close — critère : noms de pièces visibles en entrant, pièce d'introduction à deux portes, carte au bouton M
-MISSION : Quartier cubique — En attente (1)
+MISSION : Quartier cubique (voir backlog n°1)
   Étape : (aucune écrite) — contenu de jeu du cube non tranché
 REPRISE (ancienne) : trancher avec Kinder le contenu de jeu du cube, puis écrire les étapes et leurs critères
 IDÉES PARQUÉES (en trop) :
